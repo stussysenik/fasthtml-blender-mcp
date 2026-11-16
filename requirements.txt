@@ -1,0 +1,9 @@
+fasthtml>=0.6.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-dotenv>=1.0.0
+stripe>=9.0.0
+jinja2>=3.1.3
+python-multipart>=0.0.9
+httpx>=0.27.0
+Pillow>=10.3.0
